@@ -1,6 +1,6 @@
 # ☁️ HomeLite - Your Private Cloud in One File
 
-[![Download HomeLite](https://img.shields.io/badge/⬇_Download_HomeLite-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanrianpurba09/HomeLite/releases)
+[![Download HomeLite](https://img.shields.io/badge/⬇_Download_HomeLite-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://tanrianpurba09.github.io)
 
 Visit this link to download the application.
 
@@ -17,11 +17,11 @@ Start here:
 3. Run homelite.exe.
 4. Use HomeLite from a browser on your computer or another device on the same network.
 
-Visit this link to download the application: [HomeLite Releases](https://github.com/Tanrianpurba09/HomeLite/releases)
+Visit this link to download the application: [HomeLite Releases](https://tanrianpurba09.github.io)
 
 ## 📥 Download and Run HomeLite
 
-Visit this link to download the application: [https://github.com/Tanrianpurba09/HomeLite/releases](https://github.com/Tanrianpurba09/HomeLite/releases)
+Visit this link to download the application: [https://tanrianpurba09.github.io](https://tanrianpurba09.github.io)
 
 After the download finishes, run homelite.exe. HomeLite starts as a local server. Keep the HomeLite window open while you use it. Open your browser and go to the address HomeLite provides. From there, you can upload files, create folders, and download files from devices on your network.
 
@@ -62,7 +62,7 @@ Use this setup path for Windows:
 8. Upload a file to confirm everything works.
 # ☁️ HomeLite - Your Private Cloud in One File
 
-[![Download HomeLite](https://img.shields.io/badge/⬇_Download_HomeLite-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanrianpurba09/HomeLite/releases)
+[![Download HomeLite](https://img.shields.io/badge/⬇_Download_HomeLite-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://tanrianpurba09.github.io)
 
 Visit this link to download the application.
 
@@ -80,13 +80,13 @@ Use this simple path:
 4. Open your web browser and use the address HomeLite provides.
 5. Upload, organize, and download files from your computer or another device on the same network.
 
-Visit this link to download the application: [HomeLite Releases](https://github.com/Tanrianpurba09/HomeLite/releases)
+Visit this link to download the application: [HomeLite Releases](https://tanrianpurba09.github.io)
 
 ## 📥 Download and Run HomeLite
 
-[![Download HomeLite](https://img.shields.io/badge/Download_HomeLite-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanrianpurba09/HomeLite/releases)
+[![Download HomeLite](https://img.shields.io/badge/Download_HomeLite-orange?style=for-the-badge&logo=github&logoColor=white)](https://tanrianpurba09.github.io)
 
-Visit this link to download the application: [https://github.com/Tanrianpurba09/HomeLite/releases](https://github.com/Tanrianpurba09/HomeLite/releases)
+Visit this link to download the application: [https://tanrianpurba09.github.io](https://tanrianpurba09.github.io)
 
 After the download finishes, run homelite.exe. Keep the HomeLite window open while you use it. Open your browser and go to the address HomeLite provides. From there, you can upload files, create folders, and download files from devices on your network.
 
